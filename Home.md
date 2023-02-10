@@ -35,7 +35,7 @@ abstract class A { interface }
 }
 ~~~
 
-## Abstrakte Klassen:
+## Abstract classes:
 
 Java:
 ~~~ 
@@ -70,4 +70,32 @@ enum A { serializable }
 literal a;
 literal b;
 }
+~~~ 
+
+## Methods
+
+Java:
+~~~ 
+public void isFieldArrayCorrect() {
+…
+}
+~~~ 
+
+Ecore:
+* Ecore has no representation of the return value of a method. They also don't have a visibility modifier.
+~~~ 
+operation isFieldArrayCorrect();
+~~~ 
+
+## Attributes
+
+Java:
+~~~ 
+public/protected/private int uselessTestVar = 5;
+~~~ 
+
+Ecore:
+* Attributes have no visibility in Ecore.
+~~~ 
+attribute uselessTestVar : ecore::EInt[1];
 ~~~ 
