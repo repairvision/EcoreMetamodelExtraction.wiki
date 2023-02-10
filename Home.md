@@ -19,4 +19,19 @@ class A {
 
 ## Java Interface:
 
-TODO...
+Java:
+~~~
+public interface A {
+… 
+}
+~~~
+
+Ecore:
+* Interfaces do not have a visibility. They are represented in Ecore as abstract classes.
+~~~
+abstract class A { interface }
+{
+…
+}
+~~~
+
