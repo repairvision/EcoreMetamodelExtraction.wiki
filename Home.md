@@ -35,3 +35,39 @@ abstract class A { interface }
 }
 ~~~
 
+## Abstrakte Klassen:
+
+Java:
+~~~ 
+public/protective/private abstract class A {
+…
+}
+~~~
+
+Ecore: 
+~~~
+abstract class A
+{
+…
+}
+~~~
+
+## Enum
+
+Java:
+~~~ 
+public enum A {
+a,
+b;
+}
+~~~ 
+
+Ecore: 
+* The constants of an enum in Ecore have a literal keyword
+~~~ 
+enum A { serializable }
+{
+literal a;
+literal b;
+}
+~~~ 
